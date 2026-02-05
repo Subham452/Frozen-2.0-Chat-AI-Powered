@@ -1,0 +1,40 @@
+@plugin "daisyui";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .rest-tw {
+    @apply space-y-4 text-gray-100;
+  }
+
+  .rest-tw h1, .rest-tw h2, .rest-tw h3 {
+    @apply text-xl font-bold text-blue-400 mt-6 mb-2 border-b border-gray-700/50 pb-1 flex items-center gap-2;
+  }
+
+  .rest-tw strong {
+    @apply text-blue-300 font-semibold;
+  }
+
+  .rest-tw ul {
+    @apply list-none space-y-3 my-4 ml-2;
+  }
+
+  .rest-tw li {
+    @apply relative pl-6 leading-relaxed text-gray-300;
+  }
+
+  /* Custom indicator for list items */
+  .rest-tw li::before {
+    content: "→";
+    @apply absolute left-0 text-blue-500 font-bold;
+  }
+
+  .rest-tw p {
+    @apply leading-relaxed mb-4 text-gray-300;
+  }
+
+  .rest-tw code {
+    @apply bg-gray-800 text-blue-200 px-1.5 py-0.5 rounded text-xs font-mono;
+  }
+}
